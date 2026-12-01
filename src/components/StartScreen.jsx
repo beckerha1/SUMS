@@ -115,6 +115,13 @@ const StartScreen = ({
             href={BUY_ME_A_COFFEE_URL}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => {
+              if (window.gtag) {
+                window.gtag('event', 'buy_coffee_click', {
+                  link_url: BUY_ME_A_COFFEE_URL,
+                });
+              }
+            }}
           >
             <svg
               width="22"

@@ -173,6 +173,27 @@ gtag('event', 'move_rejected', {
 
 ---
 
+### 8. **buy_coffee_click**
+Fired when someone clicks the Buy Me a Coffee button on the start screen
+
+**When:** The footer button is clicked. The link still opens Buy Me a Coffee in a new tab. Google Analytics also records its automatic outbound `click` event for the same click. Use `buy_coffee_click` when you want this button on its own.
+
+**Parameters:**
+- `link_url`: The Buy Me a Coffee page URL
+
+**Example:**
+```javascript
+gtag('event', 'buy_coffee_click', {
+  link_url: 'https://www.buymeacoffee.com/harrisonbecker'
+});
+```
+
+**Use Cases:**
+- Count how often people click through to support the game
+- Confirm the click reached analytics even when the new tab is blocked
+
+---
+
 ## Viewing Events in Google Analytics
 
 ### Realtime Events (Immediate)
