@@ -11,6 +11,11 @@ test('renders the SUMS start screen', () => {
   expect(screen.getByRole('heading', { name: /daily number puzzle game/i })).toBeInTheDocument();
   expect(screen.getByRole('button', { name: /play mini sums/i })).toBeInTheDocument();
   expect(screen.getByRole('link', { name: /how to play/i })).toBeInTheDocument();
+  const coffee = screen.getByRole('link', { name: /buy me a coffee/i });
+  expect(coffee).toHaveAttribute('href', 'https://www.buymeacoffee.com/xaviergames');
+  expect(coffee).toHaveAttribute('target', '_blank');
+  expect(coffee).toHaveAttribute('rel', expect.stringContaining('noopener'));
+  expect(screen.queryByRole('img', { name: /puzzled\.online/i })).not.toBeInTheDocument();
 });
 
 test('how to play page explains the rules', () => {

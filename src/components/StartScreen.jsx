@@ -1,6 +1,8 @@
 import React from 'react';
 import SiteLinks from './SiteLinks';
 
+const BUY_ME_A_COFFEE_URL = 'https://www.buymeacoffee.com/xaviergames';
+
 const StartScreen = ({ 
   onPlayMini,
   onPlayFull, 
@@ -109,19 +111,35 @@ const StartScreen = ({
       <footer style={{ textAlign: 'center', marginTop: '30px', fontSize: '0.9rem' }}>
         <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '12px' }}>
           <a
-            href="https://puzzled.online/?ref=cert-badge&site=https%3A%2F%2Fsums.games"
-            aria-label="Certified Independent Puzzler — puzzled.online"
+            className="buy-me-a-coffee"
+            href={BUY_ME_A_COFFEE_URL}
             target="_blank"
             rel="noopener noreferrer"
-            style={{ display: 'block', lineHeight: 0 }}
           >
-            <img
-              src="https://puzzled.online/badges/certified-slim-anim-light.svg"
-              alt="Certified Independent Puzzler — puzzled.online"
-              width="180"
-              height="52"
-              style={{ display: 'block', width: '180px', height: 'auto' }}
-            />
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path
+                fill="currentColor"
+                d="M4 8.2h11.2c.3 0 .5.2.5.5v4.4a4.6 4.6 0 0 1-4.6 4.6H8.6A4.6 4.6 0 0 1 4 13.1V8.7c0-.3.2-.5.5-.5H4z"
+              />
+              <path
+                fill="currentColor"
+                d="M15.7 10h1.6a2.4 2.4 0 0 1 0 4.8h-1.6V13h1.2a.8.8 0 0 0 0-1.6h-1.2V10z"
+              />
+              <path
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                d="M7.2 4.2c.4.6.4 1.2 0 1.8-.4.6-.4 1.2 0 1.8M11.2 4.2c.4.6.4 1.2 0 1.8-.4.6-.4 1.2 0 1.8"
+              />
+            </svg>
+            Buy me a coffee
           </a>
         </div>
         <SiteLinks />
