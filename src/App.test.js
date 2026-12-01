@@ -12,7 +12,7 @@ test('renders the SUMS start screen', () => {
   expect(screen.getByRole('button', { name: /play mini sums/i })).toBeInTheDocument();
   expect(screen.getByRole('link', { name: /how to play/i })).toBeInTheDocument();
   const coffee = screen.getByRole('link', { name: /buy me a coffee/i });
-  expect(coffee).toHaveAttribute('href', 'https://www.buymeacoffee.com/xaviergames');
+  expect(coffee).toHaveAttribute('href', 'https://www.buymeacoffee.com/harrisonbecker');
   expect(coffee).toHaveAttribute('target', '_blank');
   expect(coffee).toHaveAttribute('rel', expect.stringContaining('noopener'));
   expect(screen.queryByRole('img', { name: /puzzled\.online/i })).not.toBeInTheDocument();

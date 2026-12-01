@@ -1,7 +1,7 @@
 import React from 'react';
 import SiteLinks from './SiteLinks';
 
-const BUY_ME_A_COFFEE_URL = 'https://www.buymeacoffee.com/xaviergames';
+const BUY_ME_A_COFFEE_URL = 'https://www.buymeacoffee.com/harrisonbecker';
 
 const StartScreen = ({ 
   onPlayMini,
